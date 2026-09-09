@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
-import SwapshellfImage from "../assets/Swapshellf.png";
-import InventTrackImage from "../assets/Inventrack.png";
+import SwapshellfImage from "../assets/Swap.png";
+import InventTrackImage from "../assets/Inven.png";
 import portfolioImage from "../assets/portfolio.png";
 import {
   FiGithub,
@@ -314,8 +314,7 @@ export default function Projects() {
                     </div>
                   )}
 
-                  {/* Hover button */}
-
+            
                   <motion.div
                     initial={{
                       opacity: 0,
@@ -344,13 +343,11 @@ export default function Projects() {
                       : ""
                   }`}
                 >
-                  {/* Category */}
+        
 
                   <p className="text-xs font-semibold uppercase tracking-[0.25em] text-cyan-400">
                     {project.category}
                   </p>
-
-                  {/* Title */}
 
                   <h3 className="mt-3 text-3xl font-black tracking-tight text-white sm:text-4xl">
                     {project.title}
